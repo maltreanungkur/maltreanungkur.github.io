@@ -53,7 +53,7 @@ This thesis presents a detailed exposition of the seminal 1979 paper by Kazhdan 
 ## Talks and Mini-Courses
 
 - Talk: Constructions of Macaulay Posets and Macaulay Rings <br>
-  At the End-of-Program Conference, Polymath Jr. [Slides](https://drive.google.com/uc?id=1d4_7Wy5NBvtMcwVE7sOM_zkX477xSJxT)
+  At the End-of-Program Conference, Polymath Jr. [Slides](/documents/PolymathJr_Slides.pdf)
 
 - Mini-Course: Introduction to Geometric Group Theory <br>
   As part of the UGDRP at ISI Bangalore. [Video](https://maltreanungkur.github.io/teaching/udgrp/)
