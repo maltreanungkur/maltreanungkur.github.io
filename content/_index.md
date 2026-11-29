@@ -44,7 +44,7 @@ description: Hi
     Before coming to Seattle, I completed my B.Math (Hons.) from the
     <a href="https://www.isibang.ac.in/~statmath/">Indian Statistical Institute, Bangalore</a>,
     where I was advised by
-    <a href="https://math.iisc.ac.in/~khare/">Professor Apoorva Khare</a>.
+    <a href="https://math.iisc.ac.in/~khare/">Apoorva Khare</a>.
   </p>
 
   <p>I am interested in representation theory.</p>
