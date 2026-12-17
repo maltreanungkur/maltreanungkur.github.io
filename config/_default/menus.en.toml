@@ -27,13 +27,13 @@
  weight = 10
 
 [[main]]
- name = "Teaching"
- pageRef = "teaching"
+ name = "Conferences"
+ pageRef = "conferences"
  weight = 20
 
 [[main]]
- name = "Conferences"
- pageRef = "conferences"
+ name = "Teaching"
+ pageRef = "teaching"
  weight = 30
 
 # -- Main Menu --
