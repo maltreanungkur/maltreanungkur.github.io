@@ -594,20 +594,19 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
 .tm-teaching-content table th,
 .tm-teaching-content table td {
   font-size: inherit !important;
-  padding: 0.85rem 1.1rem 0.85rem 0 !important;
-  vertical-align: top;
+  padding: 0.85rem 0.75rem !important;
+  text-align: center !important;
+  vertical-align: middle;
 }
 .tm-teaching-content table th:first-child,
-.tm-teaching-content table td:first-child { width: 19%; }
+.tm-teaching-content table td:first-child { width: 22%; }
 .tm-teaching-content table th:nth-child(2),
-.tm-teaching-content table td:nth-child(2) { width: 16%; }
-.tm-teaching-content table th:last-child,
-.tm-teaching-content table td:last-child { padding-right: 0 !important; }
+.tm-teaching-content table td:nth-child(2) { width: 20%; }
 @media(max-width: 640px) {
   #main-content > .tm-academic-content { margin-top: 1.25rem !important; }
   .tm-teaching-content table { font-size: 1rem !important; }
   .tm-teaching-content table th,
-  .tm-teaching-content table td { padding: 0.65rem 0.5rem 0.65rem 0 !important; }
+  .tm-teaching-content table td { padding: 0.65rem 0.35rem !important; }
   .tm-teaching-content table th:first-child,
   .tm-teaching-content table td:first-child,
   .tm-teaching-content table th:nth-child(2),
