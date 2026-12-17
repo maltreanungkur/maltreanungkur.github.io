@@ -1,7 +1,9 @@
 {{ define "main" }}
   {{ .Scratch.Set "scope" "list" }}
   {{ $enableToc := .Params.showTableOfContents | default (site.Params.list.showTableOfContents | default false) }}
-  {{ $showToc := and $enableToc (in .TableOfContents "<ul") }}
+  {{ $isTeaching := eq (lower .RelPermalink) "/teaching/" }}
+  {{ $isConferences := eq (lower .RelPermalink) "/conferences/" }}
+  {{ $showToc := and (not $isTeaching) $enableToc (in .TableOfContents "<ul") }}
 
   {{/* Hero */}}
   {{ if site.Params.list.showHero | default false }}
@@ -30,7 +32,7 @@
   {{ if eq (lower .RelPermalink) "/teaching/udgrp/" }}
     {{ $topClass = "lg:top-[76px]" }}
   {{ end }}
-  <section class="{{ $tocMargin }} prose flex max-w-full flex-col dark:prose-invert lg:flex-row mb-10">
+  <section class="{{ $tocMargin }} prose flex max-w-full flex-col dark:prose-invert lg:flex-row mb-10{{ if or $isTeaching $isConferences }} tm-academic-content{{ end }}{{ if $isTeaching }} tm-teaching-content{{ end }}">
     {{ if $showToc }}
       <div class="order-first lg:ms-auto px-0 lg:order-last lg:ps-8 lg:max-w-2xs{{ if eq (lower .RelPermalink) "/teaching/udgrp/" }} tm-udgrp-toc-wrap{{ end }}">
         <div class="toc ps-5 print:hidden lg:sticky {{ $topClass }}{{ if eq (lower .RelPermalink) "/teaching/udgrp/" }} tm-udgrp-toc{{ end }}{{ if eq (lower .RelPermalink) "/teaching/udgrp/" }} lg:max-h-[calc(100vh-90px)] lg:overflow-y-auto{{ end }}">

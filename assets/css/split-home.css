@@ -564,3 +564,52 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
   flex:0 0 34px!important;width:34px!important;min-width:34px!important;
  }
 }
+
+
+/* Full-width academic list pages, with Teaching's course table readable at presentation size. */
+#main-content > .tm-academic-content {
+  margin-top: 2rem !important;
+}
+#main-content > .tm-academic-content > div {
+  max-width: none !important;
+  width: 100%;
+  flex: 1 1 auto;
+}
+body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content .tm-teaching-content h2 {
+  margin-top: 2.25rem !important;
+  margin-bottom: 1rem !important;
+}
+body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content .tm-teaching-content h2:first-of-type {
+  margin-top: 2.5rem !important;
+  margin-bottom: 1rem !important;
+}
+.tm-teaching-content table {
+  width: 100% !important;
+  display: table !important;
+  font-size: 1.2rem !important;
+  line-height: 1.55;
+  margin: 1rem 0 2rem;
+  table-layout: auto;
+}
+.tm-teaching-content table th,
+.tm-teaching-content table td {
+  font-size: inherit !important;
+  padding: 0.85rem 1.1rem 0.85rem 0 !important;
+  vertical-align: top;
+}
+.tm-teaching-content table th:first-child,
+.tm-teaching-content table td:first-child { width: 19%; }
+.tm-teaching-content table th:nth-child(2),
+.tm-teaching-content table td:nth-child(2) { width: 16%; }
+.tm-teaching-content table th:last-child,
+.tm-teaching-content table td:last-child { padding-right: 0 !important; }
+@media(max-width: 640px) {
+  #main-content > .tm-academic-content { margin-top: 1.25rem !important; }
+  .tm-teaching-content table { font-size: 1rem !important; }
+  .tm-teaching-content table th,
+  .tm-teaching-content table td { padding: 0.65rem 0.5rem 0.65rem 0 !important; }
+  .tm-teaching-content table th:first-child,
+  .tm-teaching-content table td:first-child,
+  .tm-teaching-content table th:nth-child(2),
+  .tm-teaching-content table td:nth-child(2) { width: auto; }
+}
