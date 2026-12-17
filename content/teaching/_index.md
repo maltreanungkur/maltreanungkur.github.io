@@ -17,7 +17,7 @@ I have been a teaching assistant in the Department of Mathematics at the Univers
 
 ---
 
-## Indian Statistical Institute (ISI), Bangalore
+## Indian Statistical Institute, Bangalore
 
 In 2024, I gave a series of lectures on Geometric Group Theory to undergraduate students at the Indian Statistical Institute, Bangalore, as part of a minicourse. I had also mentored a few undergraduates on selected topics in geometric group theory. The lecture recordings, notes, problem sets, and students’ presentations are linked below.
 
