@@ -577,11 +577,11 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
 }
 body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content .tm-teaching-content h2 {
   margin-top: 2.25rem !important;
-  margin-bottom: 1rem !important;
+  margin-bottom: 1.5rem !important;
 }
 body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content .tm-teaching-content h2:first-of-type {
   margin-top: 2.5rem !important;
-  margin-bottom: 1rem !important;
+  margin-bottom: 1.5rem !important;
 }
 .tm-teaching-content table {
   width: 100% !important;
@@ -592,7 +592,7 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
   table-layout: auto;
   border-collapse: separate !important;
   border-spacing: 0 !important;
-  border: 1px solid #51677d !important;
+  border: 1px solid #364759 !important;
   border-radius: 5px !important;
   overflow: hidden !important;
   background: transparent !important;
@@ -605,17 +605,17 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
   vertical-align: middle;
   border: 0 !important;
 }
-/* Semi-transparent steel-blue table, approved preview. */
+/* Dark muted slate: softer translucent shading and readily visible links. */
 .tm-teaching-content table thead,
 .tm-teaching-content table tbody,
 .tm-teaching-content table tr { border: 0 !important; background: transparent !important; }
-.tm-teaching-content table th { background: rgba(69,89,111,.65) !important; }
-.tm-teaching-content table tbody tr:nth-child(odd) td { background: rgba(38,56,76,.48) !important; }
-.tm-teaching-content table tbody tr:nth-child(even) td { background: rgba(49,67,87,.48) !important; }
+.tm-teaching-content table th { background: rgba(44,60,80,.40) !important; }
+.tm-teaching-content table tbody tr:nth-child(odd) td { background: rgba(34,51,71,.25) !important; }
+.tm-teaching-content table tbody tr:nth-child(even) td { background: rgba(47,67,88,.30) !important; }
 .tm-teaching-content table th:not(:last-child),
-.tm-teaching-content table td:not(:last-child) { border-right: 1px solid #51677d !important; }
+.tm-teaching-content table td:not(:last-child) { border-right: 1px solid #364759 !important; }
 .tm-teaching-content table th,
-.tm-teaching-content table tbody tr:not(:last-child) td { border-bottom: 1px solid #51677d !important; }
+.tm-teaching-content table tbody tr:not(:last-child) td { border-bottom: 1px solid #364759 !important; }
 .tm-teaching-content table th:first-child,
 .tm-teaching-content table td:first-child { width: 22%; }
 .tm-teaching-content table th:nth-child(2),
@@ -645,4 +645,16 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
 }
 body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content .tm-teaching-content hr + h2 {
   margin-top: 0 !important;
+}
+
+.tm-teaching-content h2 + p { margin-top: 1.5rem !important; }
+.tm-teaching-content table td a {
+  color: #9bc8ff !important;
+  font-weight: 600;
+}
+.tm-teaching-content table td a:hover,
+.tm-teaching-content table td a:focus-visible {
+  color: #c5e0ff !important;
+  text-decoration: underline;
+  text-underline-offset: .16em;
 }
