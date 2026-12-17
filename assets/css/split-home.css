@@ -592,10 +592,10 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
   table-layout: auto;
   border-collapse: separate !important;
   border-spacing: 0 !important;
-  border: 1px solid #495d70 !important;
+  border: 1px solid #51677d !important;
   border-radius: 5px !important;
   overflow: hidden !important;
-  background: #182c3d !important;
+  background: transparent !important;
 }
 .tm-teaching-content table th,
 .tm-teaching-content table td {
@@ -605,17 +605,17 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
   vertical-align: middle;
   border: 0 !important;
 }
-/* Option A: opaque muted steel-blue header and alternating course rows. */
+/* Semi-transparent steel-blue table, approved preview. */
 .tm-teaching-content table thead,
 .tm-teaching-content table tbody,
 .tm-teaching-content table tr { border: 0 !important; background: transparent !important; }
-.tm-teaching-content table th { background: #354759 !important; }
-.tm-teaching-content table tbody tr:nth-child(odd) td { background: #182c3d !important; }
-.tm-teaching-content table tbody tr:nth-child(even) td { background: #24394b !important; }
+.tm-teaching-content table th { background: rgba(69,89,111,.65) !important; }
+.tm-teaching-content table tbody tr:nth-child(odd) td { background: rgba(38,56,76,.48) !important; }
+.tm-teaching-content table tbody tr:nth-child(even) td { background: rgba(49,67,87,.48) !important; }
 .tm-teaching-content table th:not(:last-child),
-.tm-teaching-content table td:not(:last-child) { border-right: 1px solid #495d70 !important; }
+.tm-teaching-content table td:not(:last-child) { border-right: 1px solid #51677d !important; }
 .tm-teaching-content table th,
-.tm-teaching-content table tbody tr:not(:last-child) td { border-bottom: 1px solid #495d70 !important; }
+.tm-teaching-content table tbody tr:not(:last-child) td { border-bottom: 1px solid #51677d !important; }
 .tm-teaching-content table th:first-child,
 .tm-teaching-content table td:first-child { width: 22%; }
 .tm-teaching-content table th:nth-child(2),
@@ -629,4 +629,20 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
   .tm-teaching-content table td:first-child,
   .tm-teaching-content table th:nth-child(2),
   .tm-teaching-content table td:nth-child(2) { width: auto; }
+}
+
+/* Distinguish the two institutional teaching sections. */
+.tm-teaching-content h2 {
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 0.22em;
+}
+.tm-teaching-content hr {
+  border: 0 !important;
+  border-top: 1px solid rgba(150,175,198,.36) !important;
+  width: 100%;
+  margin: 2.25rem 0 !important;
+}
+body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content .tm-teaching-content hr + h2 {
+  margin-top: 0 !important;
 }
