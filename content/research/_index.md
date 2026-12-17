@@ -26,7 +26,7 @@ I am broadly interested in representation theory and Lie algebras. I also enjoy 
     authors="P. Beall, E. Boyali, N. Chen, E. Chlachidze, T. T. Dao, F. Garvey, M. Johnson, Y. O. Li, N. Kuzmanovski, K. Ma, **T. Mal**, R. Marasinghe, Q. Mayo, N. Minsky-Primus, A. Seceleanu and S. Veerapaneni."
     journal="**The Electronic Journal of Combinatorics** · 33 (2026), no. 2, P2.52"
     arxiv="https://arxiv.org/abs/2502.15166"
-    journalurl="https://doi.org/10.37236/14245"
+    journalurl="https://www.combinatorics.org/ojs/index.php/eljc/article/view/v33i2p52"
     bibtex="@article{beall2026constructions, title={Constructions of Macaulay Posets and Macaulay Rings}, author={Beall, P. and Boyali, E. and Chen, E. and Chlachidze, E. and Dao, T. T. and Garvey, F. and Johnson, M. and Li, Y. O. and Kuzmanovski, N. and Ma, K. and Mal, T. and Marasinghe, R. and Mayo, Q. and Minsky-Primus, N. and Seceleanu, A. and Veerapaneni, S.}, journal={The Electronic Journal of Combinatorics}, volume={33}, number={2}, pages={P2.52}, year={2026}}"
 >}}
 

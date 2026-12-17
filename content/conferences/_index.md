@@ -6,7 +6,7 @@ showTableOfContents: false
 
 Here are some of the conferences and workshops I have attended over the years. Perhaps we might have met at one of them.
 
-- [Seattle Noncommutative Algebra Day 2026](https://sites.google.com/view/snad2026/home), University of Washington, Seattle, December 2026.
+- [Seattle Noncommutative Algebra Day 2026](https://sites.google.com/view/snad2026/), University of Washington, Seattle, December 2026.
 - [Combinatorics, Geometry, and Representation Theory](https://www.icts.res.in/program/CGRT), International Centre for Theoretical Sciences (ICTS-TIFR), Bangalore, November 2025.
 - [Geometry and Analysis of Minimal Surfaces](https://www.icts.res.in/program/GAMS), International Centre for Theoretical Sciences (ICTS-TIFR), Bangalore, August 2025.
 - [Model Theory, Algebraic Dynamics, & Differential-Algebraic Geometry](https://www.fields.utoronto.ca/activities/24-25/model-theory), Fields Institute, Toronto, June 2025.

@@ -55,7 +55,7 @@ In this lecture, Rinkiny covered the basics of group theory, including:
 
 **Lecture Notes**: <a href="/documents/GGT_Lec1.pdf">Download</a><br>
 
-**Introductory Slides**: <a href="/documents/Intro.pdf">Download</a><br>
+**Introductory Slides**: Currently unavailable.<br>
 
 **Problem Set**: <a href="/documents/GGT_P1.pdf">Download</a><br>
 
@@ -227,14 +227,14 @@ In this lecture, Rinkiny covered the following topics:
 
 As part of the final stage of the UDGRP program, students were given the opportunity to present on the following topics:  
 
-- **The Farey Tree** – Refer to <a href="/documents/OHGGT.pdf">*Office Hours with a Geometric Group Theorist* by Matt Clay and Dan Margalit, Chapter 3</a>.  
-- **Ping Pong Lemma and its applications** – Refer to <a href="/documents/OHGGT.pdf">*Office Hours with a Geometric Group Theorist* by Matt Clay and Dan Margalit, Chapter 5</a>.  
+- **The Farey Tree** – Refer to <a href="https://press.princeton.edu/books/paperback/9780691158662/office-hours-with-a-geometric-group-theorist">*Office Hours with a Geometric Group Theorist* by Matt Clay and Dan Margalit, Chapter 3</a>.  
+- **Ping Pong Lemma and its applications** – Refer to <a href="https://press.princeton.edu/books/paperback/9780691158662/office-hours-with-a-geometric-group-theorist">*Office Hours with a Geometric Group Theorist* by Matt Clay and Dan Margalit, Chapter 5</a>.  
   - Additional references:  
     1. <a href="https://capsncrunch.github.io/articles/the_ping_pong_lemma.html">The Ping Pong Lemma</a>  
     2. <a href="https://chiasme.wordpress.com/2015/03/08/an-elementary-application-of-ping-pong-lemma/">An Elementary Application of the Ping Pong Lemma</a>  
-- **Lamplighter Group** – Refer to <a href="/documents/OHGGT.pdf">*Office Hours with a Geometric Group Theorist* by Matt Clay and Dan Margalit, Chapter 15</a>.  
-- **Ends of Group** – Refer to <a href="https://www.cambridge.org/core/books/metric-spaces-of-nonpositive-curvature/9E6D1F7C57B30B2616A0A0E1DBE03F5B">*Metric Spaces of Non-Positive Curvature* by Martin R. Bridson and André Haefliger, Pages 142–148</a>.  
-- **The Hyperbolic Plane** – Refer to <a href="/documents/OHGGT.pdf">*Low-Dimensional Geometry* by Francis Bonahon, Chapter 2</a>.  
+- **Lamplighter Group** – Refer to <a href="https://press.princeton.edu/books/paperback/9780691158662/office-hours-with-a-geometric-group-theorist">*Office Hours with a Geometric Group Theorist* by Matt Clay and Dan Margalit, Chapter 15</a>.  
+- **Ends of Group** – Refer to <a href="https://link.springer.com/book/10.1007/978-3-662-12494-9">*Metric Spaces of Non-Positive Curvature* by Martin R. Bridson and André Haefliger, Pages 142–148</a>.  
+- **The Hyperbolic Plane** – Refer to <a href="https://dornsife.usc.edu/francis-bonahon/book-support/">*Low-Dimensional Geometry* by Francis Bonahon, Chapter 2</a>.  
 
 ---
 
@@ -311,6 +311,6 @@ In this session, Nikhil Nagaria, from BMath 3rd Year, presented the following to
 2. <a href="https://link.springer.com/book/10.1007/978-3-319-72254-2">C. Löh, *Geometric Group Theory*</a>
 
 ### Further Reading (For Basic Group Theory)
-1. <a href="https://www.wiley.com/en-us/Abstract+Algebra%2C+3rd+Edition-p-9780471433347">D. S. Dummit, R. M. Foote, *Abstract Algebra*</a>
+1. <a href="https://www.wiley.com/en-us/abstract-algebra-3rd-edition-p-9780471433347">D. S. Dummit, R. M. Foote, *Abstract Algebra*</a>
 2. <a href="https://link.springer.com/book/10.1007/978-1-4612-4176-8">J. J. Rotman, *An Introduction to the Theory of Groups*</a>
 <br>
