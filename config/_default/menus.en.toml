@@ -29,7 +29,12 @@
 [[main]]
  name = "Teaching"
  pageRef = "teaching"
- weight = 10
+ weight = 20
+
+[[main]]
+ name = "Conferences"
+ pageRef = "conferences"
+ weight = 30
 
 # -- Main Menu --
 # The main menu is displayed in the header at the top of the page.
