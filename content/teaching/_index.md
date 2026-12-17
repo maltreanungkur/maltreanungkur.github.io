@@ -8,7 +8,7 @@ In Winter 2027, I will be a Teaching Assistant for [Math 124: Calculus with Anal
 
 ## University of Washington, Seattle
 
-I have been a teaching assistant and grader in the Department of Mathematics at the University of Washington since Autumn 2026.
+I have been a teaching assistant in the Department of Mathematics at the University of Washington since Autumn 2026. In the past, I have TA'd for the following courses.
 
 | Term | Course | Title |
 | :---: | :---: | :---: |
@@ -17,6 +17,6 @@ I have been a teaching assistant and grader in the Department of Mathematics at 
 
 ## Indian Statistical Institute (ISI), Bangalore
 
-In 2024, I gave a series of lectures on Geometric Group Theory to undergraduate students at the Indian Statistical Institute, Bangalore, as part of a minicourse. I also mentored students on selected topics in geometric group theory. The lecture recordings, notes, problem sets, and students’ presentations are linked below.
+In 2024, I gave a series of lectures on Geometric Group Theory to undergraduate students at the Indian Statistical Institute, Bangalore, as part of a minicourse. I had also mentored a few undergraduates on selected topics in geometric group theory. The lecture recordings, notes, problem sets, and students’ presentations are linked below.
 
 <div id="tm-compact-section-marker" aria-hidden="true" hidden></div>

@@ -595,7 +595,7 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
   border: 1px solid #495d70 !important;
   border-radius: 5px !important;
   overflow: hidden !important;
-  background: transparent !important;
+  background: #182c3d !important;
 }
 .tm-teaching-content table th,
 .tm-teaching-content table td {
@@ -605,12 +605,13 @@ body:has(#tm-compact-section-marker):not(:has(.tm-paper-filters)) #main-content 
   vertical-align: middle;
   border: 0 !important;
 }
-/* A3: a lightly shaded header and entirely transparent course rows. */
+/* Option A: opaque muted steel-blue header and alternating course rows. */
 .tm-teaching-content table thead,
 .tm-teaching-content table tbody,
 .tm-teaching-content table tr { border: 0 !important; background: transparent !important; }
-.tm-teaching-content table th { background: rgba(255,255,255,0.07) !important; }
-.tm-teaching-content table td { background: transparent !important; }
+.tm-teaching-content table th { background: #354759 !important; }
+.tm-teaching-content table tbody tr:nth-child(odd) td { background: #182c3d !important; }
+.tm-teaching-content table tbody tr:nth-child(even) td { background: #24394b !important; }
 .tm-teaching-content table th:not(:last-child),
 .tm-teaching-content table td:not(:last-child) { border-right: 1px solid #495d70 !important; }
 .tm-teaching-content table th,
