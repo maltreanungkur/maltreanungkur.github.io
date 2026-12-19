@@ -21,7 +21,7 @@ You’ll find recorded lectures, notes, and problem sets on this website. If you
 
 **Participants:** Agaman Banerjee, Akshat Mishra, Arkaprovo Das, Bodhideep Joardar, Gauransh Kapur, Kalmanje Avyaktha Achar, Mohaideen Abdul Khadir M, Naveen Kumar G, Nikhil Nagaria, Payal Rajora, Rajvardhan Singh Sisodiya, Ramdas Singh, Sankha Subhro Dam, Sarvesh Soni, Sayan Dewan, V Sai Prabhav, Yuvraj Singh Rajpurohit.
 
-I would like to thank all the students who patiently attended the lectures over the course of six weeks and asked such wonderful questions. It was a pleasure discussing mathematics with you all!
+I thank all those who attended the lectures over the course of six weeks and asked such wonderful questions. It was a pleasure discussing mathematics with you all!
 
 </div>
 
